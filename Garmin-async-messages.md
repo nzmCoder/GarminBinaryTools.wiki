@@ -1,0 +1,1 @@
+Garmin Binary Explorer allows us to see the set of messages that a GPS receiver sends when we turn on the async messages. Some of the messages are documented by Garmin, some are only documented by 
