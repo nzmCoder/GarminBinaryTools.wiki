@@ -1,4 +1,4 @@
-Garmin Binary Explorer currently is able to communicate with Garmin receivers using the serial binary interface.
+Garmin Binary Explorer can communicate with Garmin receivers using the serial binary interface. The baud rate is adjustable.
 
 It supports sending the following messages:
 * 0x06, ACK (any response)
@@ -15,7 +15,7 @@ It supports decoding the following messages:
 * 0xFF, Identity
 * 0xFD, Identity, Extended
 
-In addition, it supports receiving any message whether known or unknown, and displaying as hex bytes.  
+In addition, it supports receiving any message whether known or unknown, and displaying as hex bytes.
 
 
   
