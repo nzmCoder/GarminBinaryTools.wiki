@@ -8,4 +8,4 @@ GPS V: 06, 0D, 0E, 11, 14, 16, 17, 1A, 27, 31, 33, 36, 38, FD, FF
 
 eTrex: 06, 0D, 0E, 11, 14, 16, 17, 1A, 27, 31, 33, 34, 36, 37, 38, 39, 66, FD, FF
   
-Notes: The 72 message is documented for the GPS18x. It is called a Satellite Data Record. It contains the sort of data that would be useful to draw the satellite status page display.  The elevation and azimuth of each SV, the status, etc.  Nothing useful for a Rinex file is here.
+Notes: The 72 message is documented for the GPS18x. It is called a Satellite Data Record. It contains the sort of data that would be useful to draw the satellite status page display.  The elevation and azimuth of each SV, the status, and the SNR.  Nothing useful for a Rinex file is here.
