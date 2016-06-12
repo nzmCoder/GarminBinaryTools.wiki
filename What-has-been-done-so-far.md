@@ -2,4 +2,8 @@ In March 2015 I initially found the prior work of people to decode the Garmin ra
 
 My initial work in 2015 was not successful. I could not make the program ASYNC get past the step of trying to verify a 3D satellite fix. I abandoned the work and put it aside for almost a year. By April 2016, I became interested in giving it a second shot, after reading articles about PPP (Precise Point Positioning) services sponsored by govenments free on the Internet.  I realized that maybe I could debug these programs and get them to work with the hardware I had.
 
-I  
+In late April 2016, I was able to record a 15 minute g12 file with ASYNC. At some point I got the idea that the GPS V files needed the -etrex option of GAR2RNX, so using that option I produced my first Rinex observation file. At first I tried submitting this file to OPUS, but the file got rejected for the reason that it contained only L1 observation data. After some reading I learned that Natural Resources Canada has a service called CSRS-PPP that is similar to OPUS and does process L1 only observations. You don't have to live in Canada and your observation point does not have to be in Canada. I set up a free account and uploaded the file.
+
+There was some delay because as I later learned, it takes a while for even the rapid-static precise orbits and corrections data to become available.  When I did receive the file, it showed that I had measured a point, with 95% sigma confidence, to an accuracy of 85 cm North/South, and 45 cm East/West. As a sanity check, I took the calculated point and viewed it in Google Earth.  I know that the imagery in Google Earth is not perfect, but it is said to be accurate to +/- 2 meters. My calculated point overlaid the place on the image right perfectly. It passes the sanity test.
+
+At this time, I saw this project had potential to be both fun and useful.
