@@ -2,6 +2,8 @@ Garmin Binary Explorer allows us to see the set of messages that a GPS receiver 
 
 These are the messages sent by several Garmin receivers.
 60CSx: 06, 0E, 11, 27, 31, 33, 66, 72, 99, FD, FF
+
 GPS V: 06, 0D, 0E, 11, 14, 16, 17, 1A, 27, 31, 33, 36, 38, FD, FF
+
 eTrex: 06, 0D, 0E, 11, 14, 16, 17, 1A, 27, 31, 33, 34, 36, 37, 38, 39, 66, FD, FF
   
