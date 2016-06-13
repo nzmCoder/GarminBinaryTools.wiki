@@ -11,7 +11,7 @@ Message 0x72 is documented for the GPS18x. It is called a Satellite Data Record.
 
 Message 0x99 is not documented anywhere I have found. I have made light attempts to figure out what it contains by examination. As yet, I can guess that similar to message 72 it contains a common section, and then 12 slots of data for each tracked SV.  The SVs are note identified (at least not using an identifiable char, but possibly the data in message 99 is assumed to be for the same SVs in the same order as they appear in message 72.
 
-``10 99 88     // protocol hdr  
+`10 99 88     // protocol hdr  
   
 11 00 04 00  // 4 words of message common data ??  
 BE E0 00 00   
@@ -31,4 +31,4 @@ A9 3F 3C 8C CB 3F 29 60 46 3F
 00 00 00 00 00 00 00 00 00 00  <-- This slot is tracking WAAS SV  
 00 00 00 00 00 00 00 00 00 00  <-- This slot shows "bad status"  
   
-EF 10 03 // chk and trailer``   
+EF 10 03 // chk and trailer`   
