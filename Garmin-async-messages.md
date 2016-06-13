@@ -13,14 +13,14 @@ Message 0x72 is documented for the GPS18x. It is called a Satellite Data Record.
 
 Message 0x99 is not documented anywhere I have found. I have made light attempts to figure out what it contains by examination. As yet, I can guess that similar to message 72 it contains a common section, and then 12 slots of data for each tracked SV.  The SVs are note identified (at least not using an identifiable char, but possibly the data in message 99 is assumed to be for the same SVs in the same order as they appear in message 72.
 
-10 99 88     // protocol hdr
-
-11 00 04 00  // 4 words of message common data ??
-BE E0 00 00 
-68 03 00 00 
-55 71 96 70 
-
-E0 20 E8 3F 46 19 DF 87 69 A3  <-- Could be 10 bytes of data for each SV ??
+10 99 88     // protocol hdr  
+  
+11 00 04 00  // 4 words of message common data ??  
+BE E0 00 00   
+68 03 00 00   
+55 71 96 70   
+  
+E0 20 E8 3F 46 19 DF 87 69 A3  <-- Could be 10 bytes of data for each SV ??  
 F5 BF 00 00 00 00 08 18 07 41  <-- Status says: ephemeris only, not using (note 00's)
 00 00 00 00 08 18 07 41 E5 82 
 B1 3B 24 B4 82 3B BE 4D 2A 3B 
