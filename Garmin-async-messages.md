@@ -9,9 +9,9 @@ eTrex: 06, 0D, 0E, 11, 14, 16, 17, 1A, 27, 31, 33, 34, 36, 37, 38, 39, 66, FD, F
 Notes:   
 Message 0x72 is documented for the GPS18x. It is called a Satellite Data Record. It contains the sort of data that would be useful to draw the satellite status page display.  The elevation and azimuth of each SV, the status, and the SNR.  Nothing useful for a Rinex file is here.
 
-Message 0x99 is not documented anywhere I have found. I have made light attempts to figure out what it contains by examination. As yet, I can guess that similar to message 72 it contains a common section, and then 12 slots of data for each tracked SV.  The SVs are note identified (at least not using an identifiable char, but possibly the data in message 99 is assumed to be for the same SVs in the same order as they appear in message 72.
+Message 0x99 is not documented anywhere I have found. I have made light attempts to figure out what it contains by examination. As yet, I can guess that similar to message 72 it contains a common section, and then 12 slots of data for each tracked SV.  The SVs are not identified (at least not using an identifiable char, but possibly the data in message 99 is assumed to be for the same SVs in the same order as they appear in message 72.
 
-10 99 88     // protocol hdr  
+`10 99 88     // protocol hdr  `
   
 11 00 04 00  // 4 words of message common data ??  
 BE E0 00 00   
