@@ -20,15 +20,16 @@ Message 0x99 is not documented anywhere I have found. I have made light attempts
   
 `E0 20 E8 3F 46 19 DF 87 69 A3  <-- Could be 10 bytes of data for each SV ??`  
 `F5 BF 00 00 00 00 08 18 07 41  <-- Status says: ephemeris only, not using (note 00's)`  
-`00 00 00 00 08 18 07 41 E5 82 
-`B1 3B 24 B4 82 3B BE 4D 2A 3B   `
-`2C C3 DA 42 98 70 DC 3B 1D D9   `
-`49 3F B2 C9 D8 40 D5 9D AC 40   `
-`E1 D3 CB 40 75 9A 61 3F CE 6E   `
-`A9 3F 3C 8C CB 3F 29 60 46 3F   `
-`67 8C 8E 3E BC 34 FE B8 38 17   `
-`53 AD 68 07 00 00 00 00 04 00    `
-`00 00 00 00 00 00 00 00 00 00  <-- This slot is tracking WAAS SV  `
-`00 00 00 00 00 00 00 00 00 00  <-- This slot shows "bad status"  `
+`00 00 00 00 08 18 07 41 E5 82`  
+`B1 3B 24 B4 82 3B BE 4D 2A 3B`  
+`2C C3 DA 42 98 70 DC 3B 1D D9`  
+`49 3F B2 C9 D8 40 D5 9D AC 40`  
+`E1 D3 CB 40 75 9A 61 3F CE 6E`  
+`A9 3F 3C 8C CB 3F 29 60 46 3F`  
+`67 8C 8E 3E BC 34 FE B8 38 17`  
+`53 AD 68 07 00 00 00 00 04 00`  
+`00 00 00 00 00 00 00 00 00 00  <-- This slot is tracking WAAS SV`  
+`00 00 00 00 00 00 00 00 00 00  <-- This slot shows "bad status"`  
   
-`EF 10 03 // chk and trailer   `
+`EF 10 03 // chk and trailer`  
+
