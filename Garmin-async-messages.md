@@ -2,9 +2,9 @@ Garmin Binary Explorer allows us to see the set of messages that a GPS receiver 
 
 These are the messages sent by several Garmin receivers.
 
-60CSx: 06, 0E, 11, 27, 31, 33, 66, 72, 99, FD, FF  
-GPS V: 06, 0D, 0E, 11, 14, 16, 17, 1A, 27, 31, 33, 36, 38, FD, FF  
-eTrex: 06, 0D, 0E, 11, 14, 16, 17, 1A, 27, 31, 33, 34, 36, 37, 38, 39, 66, FD, FF  
+`60CSx: 06, 0E, 11, 27, 31, 33, 66, 72, 99, FD, FF  `
+`GPS V: 06, 0D, 0E, 11, 14, 16, 17, 1A, 27, 31, 33, 36, 38, FD, FF  `
+`eTrex: 06, 0D, 0E, 11, 14, 16, 17, 1A, 27, 31, 33, 34, 36, 37, 38, 39, 66, FD, FF  `
   
 Notes:   
 Message 0x72 is documented for the GPS18x. It is called a Satellite Data Record. It contains the sort of data that would be useful to draw the satellite status page display.  The elevation and azimuth of each SV, the status, and the SNR.  Nothing useful for a Rinex file is here.
@@ -13,22 +13,22 @@ Message 0x99 is not documented anywhere I have found. I have made light attempts
 
 `10 99 88     // protocol hdr  `
   
-11 00 04 00  // 4 words of message common data ??  
-BE E0 00 00   
-68 03 00 00   
-55 71 96 70   
+`11 00 04 00  // 4 words of message common data ??  `
+`BE E0 00 00   `
+`68 03 00 00   `
+`55 71 96 70  ` 
   
-E0 20 E8 3F 46 19 DF 87 69 A3  <-- Could be 10 bytes of data for each SV ??  
-F5 BF 00 00 00 00 08 18 07 41  <-- Status says: ephemeris only, not using (note 00's)  
-00 00 00 00 08 18 07 41 E5 82   
-B1 3B 24 B4 82 3B BE 4D 2A 3B   
-2C C3 DA 42 98 70 DC 3B 1D D9   
-49 3F B2 C9 D8 40 D5 9D AC 40   
-E1 D3 CB 40 75 9A 61 3F CE 6E   
-A9 3F 3C 8C CB 3F 29 60 46 3F   
-67 8C 8E 3E BC 34 FE B8 38 17   
-53 AD 68 07 00 00 00 00 04 00    
-00 00 00 00 00 00 00 00 00 00  <-- This slot is tracking WAAS SV  
-00 00 00 00 00 00 00 00 00 00  <-- This slot shows "bad status"  
+`E0 20 E8 3F 46 19 DF 87 69 A3  <-- Could be 10 bytes of data for each SV ??  `
+`F5 BF 00 00 00 00 08 18 07 41  <-- Status says: ephemeris only, not using (note 00's)  `
+`00 00 00 00 08 18 07 41 E5 82   `
+`B1 3B 24 B4 82 3B BE 4D 2A 3B   `
+`2C C3 DA 42 98 70 DC 3B 1D D9   `
+`49 3F B2 C9 D8 40 D5 9D AC 40   `
+`E1 D3 CB 40 75 9A 61 3F CE 6E   `
+`A9 3F 3C 8C CB 3F 29 60 46 3F   `
+`67 8C 8E 3E BC 34 FE B8 38 17   `
+`53 AD 68 07 00 00 00 00 04 00    `
+`00 00 00 00 00 00 00 00 00 00  <-- This slot is tracking WAAS SV  `
+`00 00 00 00 00 00 00 00 00 00  <-- This slot shows "bad status"  `
   
-EF 10 03 // chk and trailer   
+`EF 10 03 // chk and trailer   `
