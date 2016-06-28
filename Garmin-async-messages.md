@@ -33,6 +33,6 @@ Message 0x99 is not documented anywhere I have found. I have made light attempts
   
 `EF 10 03 // chk and trailer`  
 
-New messages seen for 60CSx:
-10 68 10 22 8C 05 C0 EF CD 8F C2 24 3B 23 C2 CA 02 35 02 C1 10 03 
+New messages seen for 60CSx:   
+10 68 10 22 8C 05 C0 EF CD 8F C2 24 3B 23 C2 CA 02 35 02 C1 10 03   
 10 67 20 00 40 2B 44 00 80 F3 43 D1 58 9F 3F 6D FA 45 3B 00 00 00 80 08 23 6D BD F9 00 00 0F 10 00 00 00 39 10 03 
