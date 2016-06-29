@@ -1,5 +1,5 @@
-Q: What does this program do?  
-A: It sends messages to a Garmin GPS using an RS-232 connection and the binary format. It displays any responses in hex values. For certain messages it decodes the response and displays it dedicated fields. It has a recording feature to send the sequence of messages and record the responses to create a "G12" format binary file that mimics the files recorded by the old ASYNC program.  
+**Q:** What does this program do?  
+**A:** It sends messages to a Garmin GPS using an RS-232 connection and the binary format. It displays any responses in hex values. For certain messages it decodes the response and displays it dedicated fields. It has a recording feature to send the sequence of messages and record the responses to create a "G12" format binary file that mimics the files recorded by the old ASYNC program.  
   
 Q: How does it work?
 A: 
