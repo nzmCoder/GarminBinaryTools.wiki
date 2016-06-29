@@ -2,21 +2,21 @@
 **A:** It sends messages to a Garmin GPS using an RS-232 connection and the binary format. It displays any responses in hex values. For certain messages it decodes the response and displays it dedicated fields. It has a recording feature to send the sequence of messages and record the responses to create a "G12" format binary file that mimics the files recorded by the old ASYNC program.  
   
 **Q:** How does it work?  
-**A:** It uses undocumented messages sent by older Garmin GPS receivers when these are enabled by undocumented request messages. The best guess is that Garmin used these messages during manufacturing to test the GPS receivers. In the early 2000's when these messages were first discovered people had concerns that Garmin might remove these messages in a future firmware update.  People also had a concern that using these messages could damages the programming of the GPS receiver, which at that time would be a costly mistake.  By now, both of these concerns are OBE. Garmin 
+**A:** It uses undocumented messages sent by older Garmin GPS receivers when these are enabled by undocumented request messages. The best guess is that Garmin used these messages during manufacturing tests. In the early 2000's when these messages were first discovered people had concerns that Garmin might remove these messages in a future firmware update.  People also had a concern that using these messages could damage the programming of the GPS receiver, which at that time would be a costly mistake.  By now, both of these concerns are OBE. Garmin released the last firmware update over a decade ago.
  
-**Q:** What gps supports this?
-**A:** 
- 
-**Q:** What gps have you confirmed work?
-**A:** 
+**Q:** What GPS receivers support this?  
+**A:** Garmin receiver models prior to the "high sensitivity" models. Generally made prior to 2005. The models that give pseudo-range and carrier phase are the 12, 12XL, I, II, III, III+, V, eTrex (Summit, Venture, Legend, Vista), 60, 76.  
+   
+**Q:** What models have you used in your testing?  
+**A:** The Garmin GPS V and the eTrex Vista.  
 
-**Q:** What reqts besides gps?
-**A:** 
+**Q:** What are the requirements besides the GPS receiver?
+**A:** A computer with an RS-232 connection. A modern USB to RS-232 converter is okay, but a good quality RS-232 device using the FTDI chipset is recommended. The computer can be running any modern version of Windows, such as XP, 7, or 10.   
 
-**Q:** What pc hardware are you using?
-**A:** 
+**Q:** What PC hardware are you using?  
+**A:** Dell Vostro 3350 laptop. CP-US-03 serial to USB adapter. Windows 7.  
 
-**Q:** How does post processing work?
+**Q:** How does post processing work?  
 **A:** 
 
 **Q:** What post processing service do you use?
