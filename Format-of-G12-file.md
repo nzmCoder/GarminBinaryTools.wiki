@@ -10,7 +10,7 @@ The order of actions taken by ASYNC and the resultant messages in the G12 file a
 2. Request GPS identity, response message 0xFF.
 3. Query position, response message 0x11.
 4. Query UTC Time, response message 0x0E.
-5. Turn on One per second PVT messages, 0x33.
+5. Turn on one-per-second PVT messages, 0x33.
 6. Wait to see at least 5 PVT messages with fix quality 3 or better.
 7. Enable all async messages. Record only messages 0x36, 0x37, 0x38.
 8. The last step is allowed to continue for whatever duration is specified, possibly many minutes.
