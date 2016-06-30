@@ -4,7 +4,7 @@ The file contains binary messages from the GPS. Each message is put into the fil
 
 Any escaped DLE bytes that are part of the message payload are converted to non-escaped DLE bytes. (Double 0x10's in the original stream payload are changed to single 0x10's in the G12 file.) Finally, every message is checksum verified, and any messages that fail are dropped.  
 
-The order of actions taken by ASYNC and the resultant messages in the G12 file are as described as:  
+The order of actions taken by ASYNC and the resultant messages in the G12 file are as described as follows:  
 
 1. Turn off async messages just in case they were left on from a prior run.
 2. Request GPS identity, response message 0xFF.
