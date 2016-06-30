@@ -1,4 +1,4 @@
-The output of Antonio Tabernero Galan's ASYNC program is a binary file with a *G12 extension. The G12 file contains the raw binary output of the Garmin GPS receiver that can be converted into a Rinex observation file using Tabernero Galan's other program, GAR2RNX.    
+The output of Antonio Tabernero Galan's ASYNC program is a binary file with a *.G12 extension. The G12 file contains the raw binary output of the Garmin GPS receiver that can be converted into a Rinex observation file using Tabernero Galan's other program, GAR2RNX.    
 
 The file contains binary messages from the GPS. Each message is put into the file starting with the command ID, followed by the size in bytes, then the payload bytes. The G12 format does not contain the frame byte prior to the command ID, and it does not contain the checksum byte or the two framing bytes that come after the checksum.  
 
