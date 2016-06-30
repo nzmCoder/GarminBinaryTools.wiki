@@ -14,3 +14,4 @@ The order of actions taken by ASYNC and the resultant messages in the G12 file a
 6. Wait to see at least 5 PVT messages with fix quality 3 or better.
 7. Enable all async messages. Record only messages 0x36, 0x37, 0x38.
 8. The last step is allowed to continue for whatever duration is specified, possibly many minutes.
+9. Turn off async messages, end the program.  
