@@ -6,4 +6,4 @@ Unfortunately all these programs are now either unavailable, or not kept up to d
 
 However there is still fun to be had. First, Garmin receivers that support this are still readily available on the used market, and they are cheap. A GPS 5 or eTrex can be purchased for less than $50. Second, the post-processing step has gotten a lot easier. The Canadian CSRS PPP service works with L1 only (single frequency) Rinex files, and will usually produce a 95% sigma result of accuracy in the sub-meter range.  
 
-This program, used with GAR2RNX, which I include here, can directly produce Rinex observation file that can be sent off to CSRS PPP.  
+This program, used with GAR2RNX, which is included here, can produce Rinex observation files that can be sent to CSRS PPP for precise point position post processing.  
