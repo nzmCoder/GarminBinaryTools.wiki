@@ -25,6 +25,3 @@
 **Q:** What kind of accuracy are you getting?  
 **A:** Typically in the range of 4 to 6 decimeters, according to the 95% sigma values.  I have repeatedly measured a single point, and the values are consistent with that.  
 
-**Q:** How can the accuracy be verified?  
-**A:** The best way would be to measure a point with known coordinates. It is harder than it looks to find a point that meets all these requirements:  Has measured GPS coordinates, is accessible (not in a restricted area, behind a fence, on private property), is somewhat discrete (not in or close to a public street, such that setting up there for 20 minutes with strange looking equipment would attract attention). Finding a benchmark in a park measured by GPS would be ideal.   
- 
