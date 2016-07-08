@@ -9,6 +9,8 @@ These are the messages sent by several Garmin receivers.
 Notes:   
 Message 0x72 is documented for the GPS18x. It is called a Satellite Data Record. It contains the sort of data that would be useful to draw the satellite status page display.  The elevation and azimuth of each SV, the status, and the SNR.  Nothing useful for a Rinex file is here.
 
+Messages 0x67 and 0x68 are associated with the magnetic compass. They are sent only when the compass feature is turned on. Message 0x67 has the same data in every message, even across power cycles. When the compass is recalibrated, the data changes. Message 0x68 seems to settle when the GPS is held still, but changes a lot when the GPS is rotated, so this message appears to be indicating the direction.  
+ 
 Message 0x99 is not documented anywhere I have found. I have made light attempts to figure out what it contains by examination. As yet, I can guess that similar to message 72 it contains a common section, and then 12 slots of data for each tracked SV.  The SVs are not identified (at least not using an identifiable char, but possibly the data in message 99 is assumed to be for the same SVs in the same order as they appear in message 72.
 
 `10 99 88     // protocol hdr`  
