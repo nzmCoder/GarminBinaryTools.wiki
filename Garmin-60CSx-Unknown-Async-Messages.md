@@ -1,18 +1,18 @@
-Msg 0x27
+Msg 0x27  
 10 27 02 19 00 BE 10 03 
 
-Msg 0x66
+Msg 0x66  
 10 66 14 1B CB F1 42 97 12 C2 47 33 33 EB 41 00 5C 8D 46 00 FE CF 46 E7 10 03 
 
-Msg 0x67
+Msg 0x67  
 10 67 20 00 C0 F4 43 00 40 F5 43 2A 46 8D 3F 48 1A 22 3B 00 00 00 80 08 23 6D BD F8 00 00 10 10 00 00 00 22 10 03 
 
-Msg 0x68
+Msg 0x68  
 10 68 10 68 88 6E BF 20 1E 14 C2 EA 00 DA 41 D0 01 0F 02 70 10 03 
 
-Msg 0x99
+Msg 0x99  
 10 99 88 11 00 06 00 29 0F 1E 00 70 03 00 00 07 F0 4A FF DF 20 E8 3F 8D 00 94 3B 6B A3 F5 BF DD 24 06 01 D0 40 1E 41 DD 24 06 01 D0 40 1E 41 00 00 00 00 A1 30 1B 3C A9 41 E9 3B A6 FD C9 42 A1 30 1B 3C 16 4D 99 3F 41 FF C4 40 5B EF 42 41 5F 0F 49 41 84 2C 89 3F 95 99 B9 3F 3C CA E6 3F ED A2 7B 3F 39 95 8E 3E DA 08 05 3A 5C 72 31 AD 70 07 00 00 00 00 06 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 47 10 03 
 
-Notes:
+Notes:  
 This model also emits messages 0x33 and 0x72 which are known and documented by Garmin.
-Messages 0x67 and 0x68 are emitted only when the magnetic compass is turned on. Msg 0x67 may be compass calibration and msg 0x68 may be current heading. 
+Messages 0x67 and 0x68 are emitted only when the magnetic compass is turned on. Msg 0x67 may be compass calibration and msg 0x68 may be current heading.   
