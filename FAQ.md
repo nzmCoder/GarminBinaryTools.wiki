@@ -25,3 +25,10 @@
 **Q:** What kind of accuracy are you getting?  
 **A:** Typically in the range of 4 to 6 decimeters, according to the 95% sigma values.  I have repeatedly measured a single point, and the values are consistent with that.  
 
+**Q:** Is the program ASYNC still needed?  
+**A:** I don't use it much, but it has different features than GarminBinary so it might be useful. I have tried to fix its serial port problems, but I don't agree with its logic of opening and closing the serial port many times during operation.  I haven't entirely eliminated errors when using the eTrex with ASYNC.  
+**Q:** What is a good example command line for ASYNC?  
+**A:** This one works for me:  
+async -p \\.\COM16 -rinex -t 900 -o myfile.g12  
+Note that the com port uses the "fully qualified" form to specify in this example COM16.  Note sure why, but for me this was necessary to make it work.  
+
